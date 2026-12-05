@@ -46,6 +46,7 @@
     <h2>Work experience</h2>
     <ul class="timeline">
       <li><h3>Lead Software Engineer</h3>Leapfrog Technology Inc.<small>Jan 2021 – Present</small><ul><li>Lead engineering across teams in Nepal and the US</li><li>Built background job infrastructure with self-hosted Inngest, moving storage from SQLite to PostgreSQL</li><li>Migrated rich-text editing from DraftJS to Lexical</li><li>Set frontend standards and cleaned up a legacy React app</li><li>Integrated Microsoft Outlook using msal-node</li></ul></li>
+      <li><h3><a href="https://www.nepalbhasa.org">NepalBhasa</a> (Volunteer)</h3>React Developer<small>2020</small><ul><li>Built the quiz section and wrapper components for a community project to help people learn the language</li></ul></li>
       <li><h3>Software Developer</h3>Innovate Tech<small>Sep 2018 – Dec 2020</small><ul><li>Built responsive React apps with interactive video</li><li>Developed Node.js APIs and an Apollo GraphQL API gateway</li><li>Implemented microservices and unit tests with Chai</li></ul></li>
       <li><h3>Associate Software Engineer</h3>Merchantrade Asia Sdn Bhd<small>Jan 2018 – Sep 2018</small><ul><li>Maintained and optimized ETL/ELT workflows</li><li>Supported a .NET MVC 4 app for monitoring suspicious transactions</li></ul></li>
       <li><h3>Software Development Intern</h3>Techrise, Pulchowk<small>Oct 2016 – Feb 2017</small><ul><li>Worked on the Techrise platform, quiz features and the TWB project in Ruby on Rails</li></ul></li>
@@ -72,11 +73,6 @@
       <li><h3>Training</h3>Ruby on Rails Bootcamp (Techrise) and CloudFactory Mentorship</li>
     </ul>
   </section>
-      <section id="projects" class="card">
-    <h2>Volunteer project</h2>
-    <h3><a href="https://www.nepalbhasa.org">NepalBhasa</a> (2020)</h3>
-    <p>A community project to help people learn the language, with a dictionary, baby names and a quiz. I built the quiz section and wrapper components in React.</p>
-  </section>
     </div>
   </div>
 </main>
@@ -88,14 +84,14 @@ document.getElementById('greeting').textContent =
 document.getElementById('year').textContent = now.getFullYear();
 document.querySelectorAll('.exp').forEach(e => e.textContent = now.getFullYear() - 2018);
 const bar = document.getElementById('bar'), social = document.getElementById('social');
-const toggle = () => bar.classList.toggle('on', social.getBoundingClientRect().bottom < 60);
+const toggle = () => bar.classList.toggle('on', social.getBoundingClientRect().bottom <= bar.offsetHeight + 2);
 addEventListener('scroll', toggle, {passive: true});
 toggle();
 // one scroll down from the header jumps to the details
 const main = document.querySelector('main');
 let jumping = false;
 addEventListener('wheel', e => {
-  const target = main.offsetTop - 60;
+  const target = main.offsetTop - bar.offsetHeight;
   if (e.ctrlKey || (!jumping && (e.deltaY <= 0 || scrollY >= target - 5))) return;
   e.preventDefault();
   if (jumping) return;
