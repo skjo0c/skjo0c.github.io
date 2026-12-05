@@ -3,87 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sujan Krishna Joshi | Lead Software Engineer</title>
-<meta property="og:image" content="https://skj.com.np/fb_image.png">
-<meta name="description" content="Personal website of Sujan Krishna Joshi, Lead Software Engineer in Lalitpur, Nepal.">
-<style>
-:root{--bg:#fafaf9;--text:#1c1917;--muted:#6b645e;--line:#e7e5e4;--accent:#0f766e}
-:root[data-theme="dark"]{--bg:#121212;--text:#ededed;--muted:#a3a3a3;--line:#2a2a2a;--accent:#2dd4bf}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:1rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;transition:background .25s,color .25s}
-.wrap{max-width:680px;margin:auto;padding:0 20px}
-a{color:var(--accent)}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
-nav a{color:var(--muted);text-decoration:none;font-size:.9rem}
-nav a:hover{color:var(--accent)}
-nav .brand{margin-right:auto;color:var(--text);font-weight:700}
-button{background:none;border:1px solid var(--line);color:var(--text);border-radius:20px;padding:4px 12px;cursor:pointer;font:inherit;font-size:.85rem}
-header{padding:72px 0 40px}
-h1{font-size:clamp(2rem,7vw,3rem);line-height:1.15;letter-spacing:-.02em}
-.tag{color:var(--accent);font-weight:600;margin:8px 0 20px}
-.links{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
-.links a{display:block;border:1px solid var(--line);border-radius:8px;padding:6px 14px;text-decoration:none;color:var(--text)}
-.links a:hover{border-color:var(--accent);color:var(--accent)}
-section{padding:40px 0;border-top:1px solid var(--line);scroll-margin-top:60px}
-h2{font-size:1.25rem;margin-bottom:20px}
-.timeline{list-style:none;border-left:2px solid var(--line)}
-.timeline li{position:relative;padding:0 0 24px 20px}
-.timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
-h3{font-size:1rem}
-small{display:block;color:var(--muted);font-size:.85rem}
-footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem}
-.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
-.js .reveal.show{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
-.logo{display:block;max-width:160px;height:auto;margin-bottom:20px;transition:transform .3s}
-.logo:hover{transform:scale(1.05)}
-.links a,button{transition:transform .2s,border-color .2s,color .2s}
-.links a:hover,button:hover{transform:translateY(-2px)}
-li ul{padding-left:18px;margin-top:8px}
-dt{font-weight:700;margin-top:12px}
-header{margin-top:24px;padding:48px 24px;border-radius:12px;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url(background.jpg) center/cover;color:#fff;text-shadow:0 1px 4px #000}
-header .tag{color:#5eead4}
-header .links a{color:#fff;background:rgba(0,0,0,.45)}
-.logo{filter:drop-shadow(0 0 10px #fff)}
-</style>
+<title>WhiteshadoW</title>
+<meta name="description" content="Sujan Krishna Joshi, Software Engineer in Lalitpur, Nepal.">
+<meta property="og:image" content="https://skj.com.np/profile.jpg">
 <link rel="icon" type="image/png" href="logo2.png">
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+<link rel="stylesheet" href="index.css">
 </head>
 <body>
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">SKJ</a>
-    <a href="#about">About</a>
-    <a href="#work">Work</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#education">Education</a>
-    <button id="theme" type="button">Dark</button>
+<nav class="bar" id="bar">
+  <a class="brand" href="#top"><img src="logo2.png" alt="Back to top">skj</a>
+  <div>
+    <a href="https://www.linkedin.com/in/sujan-joshi-958342132" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    <a class="btn" href="Sujan_Krishna_Joshi_Resume.pdf" download><i class="fas fa-download"></i> Download resume</a>
   </div>
 </nav>
-
-<main class="wrap" id="top">
-  <header>
-    <img class="logo" src="logo2.png" alt="SKJ logo" onerror="this.hidden=true">
-    <h1>Sujan Krishna Joshi</h1>
-    <p class="tag">Lead Software Engineer // Gamer</p>
-    <ul class="links">
-      <li><a href="https://github.com/skjo0c">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/sujan-joshi-958342132">LinkedIn</a></li>
-      <li><a href="https://www.instagram.com/skjo0c">Instagram</a></li>
-      <li><a href="https://www.facebook.com/sujan.joshi.750">Facebook</a></li>
-      <li><a href="mailto:skj.jo0c@gmail.com">Email</a></li>
-    </ul>
-  </header>
-
-  <section id="about" class="reveal">
-    <h2>About me</h2>
-    <p>I'm a software engineer in Lalitpur, Nepal, with <span id="exp">8</span>+ years of experience building and modernizing web applications and backend systems. I lead engineering across distributed teams, drive architecture decisions and set engineering standards. Off the clock, I enjoy video games and follow FC Barcelona.</p>
-  </section>
-
-  <section id="work" class="reveal">
+<div class="dock">
+  <a href="#about" aria-label="About"><i class="fas fa-user-secret"></i></a>
+  <a href="#education" aria-label="Education"><i class="fas fa-user-graduate"></i></a>
+  <a href="#work" aria-label="Work"><i class="fas fa-briefcase"></i></a>
+</div>
+<header class="showcase" id="top">
+  <div class="content">
+    <img src="logo2.png" alt="WhiteshadoW">
+    <div id="greeting"></div>
+    <h1><span>SUJAN KRISHNA JOSHI</span></h1>
+    <div>SOFTWARE ENGINEER // GAMER</div>
+  </div>
+</header>
+<div class="social" id="social">
+  <a href="https://www.facebook.com/sujan.joshi.750" target="_blank" rel="noopener" aria-label="facebook" title="facebook"><i class="fab fa-facebook"></i></a>
+  <a href="https://www.instagram.com/skjo0c" target="_blank" rel="noopener" aria-label="instagram" title="instagram"><i class="fab fa-instagram"></i></a>
+  <a href="https://github.com/skjo0c" target="_blank" rel="noopener" aria-label="github" title="github"><i class="fab fa-github"></i></a>
+  <a href="https://www.linkedin.com/in/sujan-joshi-958342132" target="_blank" rel="noopener" aria-label="linkedin" title="linkedin"><i class="fab fa-linkedin"></i></a>
+</div>
+<main>
+  <section id="about" class="card"><h2>About Me</h2><p>I love the challenge and coding is sugar for me. Always thinking about it! And there might be some time where I get overdosed and fly away, not too far, just from my workspace to the couch where I can play online games with my friends. I love to explore new things and, most importantly, I am always searching for my first opportunity to change the world, or country, or community, or at least my neighbourhood.</p>
+<p>I am currently engaged with my job at Leapfrog Technology, where I work as a full stack developer on multiple projects with JS frameworks. I have been bouncing around trying to figure out the programming language I prefer, and so far I have tried Ruby, JS and Golang. (If I may include the programming languages that I can write Hello World in, there are Python, Dart, C, C++ and C#.)</p>
+<p>I love listening to any genre of music, playing games, virtual or real, you name it, reading and writing poems, and of course coding. I don't like travelling and I absolutely hate light theme.</p></section>
+  <div class="cols">
+    <section id="work" class="card">
     <h2>Work experience</h2>
     <ul class="timeline">
       <li><h3>Lead Software Engineer</h3>Leapfrog Technology Inc.<small>Jan 2021 – Present</small><ul><li>Lead engineering across teams in Nepal and the US</li><li>Built background job infrastructure with self-hosted Inngest, moving storage from SQLite to PostgreSQL</li><li>Migrated rich-text editing from DraftJS to Lexical</li><li>Set frontend standards and cleaned up a legacy React app</li><li>Integrated Microsoft Outlook using msal-node</li></ul></li>
@@ -92,8 +51,8 @@ header .links a{color:#fff;background:rgba(0,0,0,.45)}
       <li><h3>Software Development Intern</h3>Techrise, Pulchowk<small>Oct 2016 – Feb 2017</small><ul><li>Worked on the Techrise platform, quiz features and the TWB project in Ruby on Rails</li></ul></li>
     </ul>
   </section>
-
-  <section id="skills" class="reveal">
+    <div class="side">
+      <section id="skills" class="card">
     <h2>Skills</h2>
     <dl>
       <dt>Languages</dt><dd>JavaScript, Python, Ruby, Go, Java</dd>
@@ -104,14 +63,7 @@ header .links a{color:#fff;background:rgba(0,0,0,.45)}
       <dt>Spoken languages</dt><dd>Nepali, Newari, English (fluent), Japanese (beginner)</dd>
     </dl>
   </section>
-
-  <section id="projects" class="reveal">
-    <h2>Volunteer project</h2>
-    <h3><a href="https://www.nepalbhasa.org">NepalBhasa</a> (2020)</h3>
-    <p>A community project to help people learn the language, with a dictionary, baby names and a quiz. I built the quiz section and wrapper components in React.</p>
-  </section>
-
-  <section id="education" class="reveal">
+      <section id="education" class="card">
     <h2>Education and training</h2>
     <ul class="timeline">
       <li><h3>BSc CSIT, Tribhuvan University</h3>Himalaya College of Engineering, Chyasal<small>2013 – 2018</small></li>
@@ -120,50 +72,25 @@ header .links a{color:#fff;background:rgba(0,0,0,.45)}
       <li><h3>Training</h3>Ruby on Rails Bootcamp (Techrise) and CloudFactory Mentorship</li>
     </ul>
   </section>
+      <section id="projects" class="card">
+    <h2>Volunteer project</h2>
+    <h3><a href="https://www.nepalbhasa.org">NepalBhasa</a> (2020)</h3>
+    <p>A community project to help people learn the language, with a dictionary, baby names and a quiz. I built the quiz section and wrapper components in React.</p>
+  </section>
+    </div>
+  </div>
 </main>
-
-<footer><div class="wrap">© <span id="year">2026</span> Sujan Krishna Joshi</div></footer>
-
+<footer>Sujan Krishna Joshi &copy; <span id="year">2026</span></footer>
 <script>
-const root = document.documentElement;
-const btn = document.getElementById('theme');
-
-function setTheme(theme) {
-  root.dataset.theme = theme;
-  btn.textContent = theme === 'dark' ? 'Light' : 'Dark';
-}
-
-let saved;
-try { saved = localStorage.getItem('theme'); } catch (e) {}
-setTheme(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
-
-btn.addEventListener('click', () => {
-  const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
-  setTheme(next);
-  try { localStorage.setItem('theme', next); } catch (e) {}
-});
-
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// Full years since the first full-time role (January 2018; months start at 0)
-const start = new Date(2018, 0);
-const now = new Date();
-const years = now.getFullYear() - start.getFullYear() - (now.getMonth() < start.getMonth() ? 1 : 0);
-document.getElementById('exp').textContent = years;
-
-// Fade sections in on scroll
-if ('IntersectionObserver' in window) {
-  root.classList.add('js');
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('show');
-        observer.unobserve(entry.target);
-      }
-    });
-  });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-}
+const now = new Date(), hour = now.getHours();
+document.getElementById('greeting').textContent =
+  "Hey, Good " + (hour < 12 ? "Morning" : hour < 17 ? "Afternoon" : "Evening") + "! I'm";
+document.getElementById('year').textContent = now.getFullYear();
+document.querySelectorAll('.exp').forEach(e => e.textContent = now.getFullYear() - 2018);
+const bar = document.getElementById('bar'), social = document.getElementById('social');
+const toggle = () => bar.classList.toggle('on', social.getBoundingClientRect().bottom < 60);
+addEventListener('scroll', toggle, {passive: true});
+toggle();
 </script>
 </body>
 </html>
