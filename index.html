@@ -91,6 +91,18 @@ const bar = document.getElementById('bar'), social = document.getElementById('so
 const toggle = () => bar.classList.toggle('on', social.getBoundingClientRect().bottom < 60);
 addEventListener('scroll', toggle, {passive: true});
 toggle();
+// one scroll down from the header jumps to the details
+const main = document.querySelector('main');
+let jumping = false;
+addEventListener('wheel', e => {
+  const target = main.offsetTop - 60;
+  if (e.ctrlKey || (!jumping && (e.deltaY <= 0 || scrollY >= target - 5))) return;
+  e.preventDefault();
+  if (jumping) return;
+  jumping = true;
+  scrollTo({top: target, behavior: 'smooth'});
+  setTimeout(() => jumping = false, 900);
+}, {passive: false});
 </script>
 </body>
 </html>
